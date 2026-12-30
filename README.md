@@ -6,20 +6,20 @@ This repository uses a **modular monolith** structure inside a single Next.js ap
 
 > **Project status:** Initial scaffold only. Route placeholders and module directories are in place; application features, backend integration, AI integration, design tokens, and automated tests are **Planned**.
 
-Official project brief: https://supportrevou.github.io/vi-fsse-mamabear/
+Official project brief: [https://supportrevou.github.io/vi-fsse-mamabear/](https://supportrevou.github.io/vi-fsse-mamabear/)
 
 ---
 
 ## Project Overview: Group A vs Group B
 
-| Aspect | Group A — MamaBear Online Store | Group B — Ops Hub |
-| --- | --- | --- |
-| **Route prefix** | `src/app/(main)` (`/`) | `src/app/ops-hub` (`/ops-hub`) |
-| **Module directory** | `src/modules/online-store` | `src/modules/ops-hub` |
-| **Auth routes** | `src/app/(auth)` (`/login`, `/register`) — shared; flow to be finalized | `src/app/(auth)` (`/login`, `/register`) — shared; flow to be finalized |
-| **Core features (Planned)** | Catalog & admin, cart & checkout (sandbox payment) | Order hub, stock & warehouse, dashboard |
-| **AI feature (Planned)** | AI product finder via OpenRouter with medical guardrails (health questions redirected to MamaBear WhatsApp) | AI assistant via OpenRouter (any data mutation requires explicit staff confirmation) |
-| **Current status** | Scaffold placeholder page & layout | Scaffold placeholder page & layout |
+| Aspect                      | Group A — MamaBear Online Store                                                                             | Group B — Ops Hub                                                                    |
+| --------------------------- | ----------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
+| **Route prefix**            | `src/app/(main)` (`/`)                                                                                      | `src/app/ops-hub` (`/ops-hub`)                                                       |
+| **Module directory**        | `src/modules/online-store`                                                                                  | `src/modules/ops-hub`                                                                |
+| **Auth routes**             | `src/app/(auth)` (`/login`, `/register`) — shared; flow to be finalized                                     | `src/app/(auth)` (`/login`, `/register`) — shared; flow to be finalized              |
+| **Core features (Planned)** | Catalog & admin, cart & checkout (sandbox payment)                                                          | Order hub, stock & warehouse, dashboard                                              |
+| **AI feature (Planned)**    | AI product finder via OpenRouter with medical guardrails (health questions redirected to MamaBear WhatsApp) | AI assistant via OpenRouter (any data mutation requires explicit staff confirmation) |
+| **Current status**          | Scaffold placeholder page & layout                                                                          | Scaffold placeholder page & layout                                                   |
 
 ---
 
@@ -27,21 +27,23 @@ Official project brief: https://supportrevou.github.io/vi-fsse-mamabear/
 
 Exact packages and versions from `package.json`:
 
-| Category | Technology | Version |
-| --- | --- | --- |
-| **Framework** | Next.js (App Router, Turbopack) | `16.5.3` |
-| **UI Library** | React / React DOM | `19.3.1` |
-| **Styling** | Tailwind CSS (`@tailwindcss/turbopack`) | `4.3.3` |
-| **Language** | TypeScript | `^5` |
-| **Linting** | ESLint / `eslint-config-next` | `^10` / `16.5.3` |
+| Category             | Technology                                          | Version               |
+| -------------------- | --------------------------------------------------- | --------------------- |
+| **Framework**        | Next.js (App Router, Turbopack)                     | `16.5.3`              |
+| **UI Library**       | React / React DOM                                   | `19.3.1`              |
+| **Styling**          | Tailwind CSS (`@tailwindcss/turbopack`)             | `4.3.3`               |
+| **Language**         | TypeScript                                          | `^5`                  |
+| **Linting**          | ESLint / `eslint-config-next`                       | `^10` / `16.5.3`      |
 | **Type definitions** | `@types/node` / `@types/react` / `@types/react-dom` | `^20` / `^19` / `^19` |
 
 Key configuration in `next.config.ts`:
+
 - `cacheComponents: true`
 - `partialPrefetching: true`
 - Turbopack CSS loader rule using `@tailwindcss/turbopack`
 
 Planned integrations (not yet installed in `package.json`):
+
 - **AI provider:** OpenRouter (Planned)
 - **Automated testing:** Test runner/framework to be selected and configured (Planned)
 - **Brand fonts:** `Quicksand` & `Urbanist` (Planned; starter currently loads `Geist` and `Geist_Mono` in `src/app/layout.tsx`)
@@ -98,6 +100,7 @@ fe-mamabear/
 ## Getting Started
 
 ### Prerequisites
+
 - Node.js (compatible with Next.js `16.5.3` and `@types/node` `^20`)
 - npm
 
@@ -113,14 +116,15 @@ npm install
 
 Only the scripts defined in `package.json` exist currently:
 
-| Command | Underlying Script | Purpose |
-| --- | --- | --- |
-| `npm run dev` | `next dev` | Start the local development server at `http://localhost:3000` |
-| `npm run lint` | `eslint` | Run ESLint across the repository |
-| `npm run build` | `next build` | Create a production build |
-| `npm run start` | `next start` | Run the production build locally |
+| Command         | Underlying Script | Purpose                                                       |
+| --------------- | ----------------- | ------------------------------------------------------------- |
+| `npm run dev`   | `next dev`        | Start the local development server at `http://localhost:3000` |
+| `npm run lint`  | `eslint`          | Run ESLint across the repository                              |
+| `npm run build` | `next build`      | Create a production build                                     |
+| `npm run start` | `next start`      | Run the production build locally                              |
 
 Current placeholder routes after running `npm run dev`:
+
 - `/` — Online Store (Group A)
 - `/login` — Login (shared auth)
 - `/register` — Register (shared auth)
@@ -166,14 +170,14 @@ Planned variable categories (names only — no secret values should ever be comm
 
 The program runs for **8 weeks across 4 two-week sprints**:
 
-| Sprint | Duration | Phase | Gate / Milestone |
-| --- | --- | --- | --- |
-| **Sprint 1** | Weeks 1–2 | Foundation & Visual Shell | Refer to the official brief for exact gate criteria |
+| Sprint       | Duration  | Phase                        | Gate / Milestone                                    |
+| ------------ | --------- | ---------------------------- | --------------------------------------------------- |
+| **Sprint 1** | Weeks 1–2 | Foundation & Visual Shell    | Refer to the official brief for exact gate criteria |
 | **Sprint 2** | Weeks 3–4 | Discovery & Data Integration | Refer to the official brief for exact gate criteria |
-| **Sprint 3** | Weeks 5–6 | Transaction Engine | Refer to the official brief for exact gate criteria |
-| **Sprint 4** | Weeks 7–8 | App Management & Go-Live | Refer to the official brief for exact gate criteria |
+| **Sprint 3** | Weeks 5–6 | Transaction Engine           | Refer to the official brief for exact gate criteria |
+| **Sprint 4** | Weeks 7–8 | App Management & Go-Live     | Refer to the official brief for exact gate criteria |
 
-> Exact deliverables, cohort dates, and gate pass requirements are defined in the official brief: https://supportrevou.github.io/vi-fsse-mamabear/
+> Exact deliverables, cohort dates, and gate pass requirements are defined in the official brief: [https://supportrevou.github.io/vi-fsse-mamabear/](https://supportrevou.github.io/vi-fsse-mamabear/)
 
 ---
 
@@ -183,15 +187,15 @@ Status: **Planned** (not yet applied in `src/app/globals.css` or `src/app/layout
 
 ### Color Palette
 
-| Token | Hex | Usage Notes |
-| --- | --- | --- |
-| Soft Pink | `#FACBD8` | Surfaces, subtle accents, highlights |
+| Token        | Hex       | Usage Notes                                             |
+| ------------ | --------- | ------------------------------------------------------- |
+| Soft Pink    | `#FACBD8` | Surfaces, subtle accents, highlights                    |
 | Primary Pink | `#D5557E` | Primary actions/buttons (**use black text on buttons**) |
-| Brown | `#6C4735` | Brand accent, headings, or secondary emphasis |
+| Brown        | `#6C4735` | Brand accent, headings, or secondary emphasis           |
 
 ### Typography
 
-| Role | Font Family | Status |
-| --- | --- | --- |
+| Role         | Font Family | Status  |
+| ------------ | ----------- | ------- |
 | **Headings** | `Quicksand` | Planned |
-| **Body** | `Urbanist` | Planned |
+| **Body**     | `Urbanist`  | Planned |
