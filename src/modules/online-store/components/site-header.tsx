@@ -1,0 +1,4 @@
+import Image from "next/image";
+import Link from "next/link";
+
+export function SiteHeader() { return <header className="border-b border-[#f3dbe3] bg-white"><div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-4"><Link href="/" aria-label="MamaBear home"><Image src="/Brand Identity/Logo Mamabear.png" alt="MamaBear" width={180} height={52} className="h-auto w-[145px] sm:w-[180px]" priority /></Link><nav aria-label="Main navigation" className="hidden items-center gap-2 md:flex"><Link href="/">Home</Link><Link href="/catalog">Catalog</Link><Link href="/cart">Cart & checkout</Link><Link href="/ai-finder">AI finder</Link><Link href="/admin">Admin</Link></nav><Link href="/login" className="hidden rounded-full px-4 py-2 font-semibold sm:inline-flex">Masuk</Link><Link href="/cart" className="rounded-full border-2 border-[#6c4735] px-4 py-2 font-heading font-bold">Cart (0)</Link></div></header>; }

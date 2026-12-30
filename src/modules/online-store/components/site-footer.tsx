@@ -1,0 +1,1 @@
+export function SiteFooter() { return <footer className="border-t border-[#f3dbe3] bg-white"><div className="mx-auto max-w-6xl px-5 py-8 text-sm"><p className="font-heading font-bold">MamaBear</p><p className="mt-2">Nutrisi penuh kasih untuk keluarga.</p><p className="mt-4 text-xs">Untuk pertanyaan kesehatan, hubungi tim MamaBear.</p></div></footer>; }
