@@ -21,7 +21,7 @@ export default function OpsHubLayout({
 
         {/* TEMPORARY SIDEBAR TRIGGER */}
         <div className="p-4">
-          <SidebarTrigger />
+          <SidebarTrigger className="cursor-pointer"/>
         </div>
 
         {/* TODO (Group B): Navbar Ops Hub */}
