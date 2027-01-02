@@ -6,7 +6,6 @@ import {
   LayoutDashboard,
   ClipboardList,
   Package,
-  Sparkles,
   FlaskConical,
   ChartNoAxesCombined,
 } from "lucide-react";
@@ -62,7 +61,7 @@ export default function OpsSidebar() {
   return (
     <Sidebar
       collapsible="offcanvas"
-      className="border-r border-[#EAD9DD] text-[#694B3C]"
+      className="border-r border-[#EAD9DD] text-brown"
     >
       {/* SIDEBAR HEADER */}
       <SidebarHeader className="bg-white px-6 py-6">
@@ -95,14 +94,24 @@ export default function OpsSidebar() {
                         />
                       }
                       isActive={isActive}
-                      className="h-11 rounded-full px-4 text-[#694B3C] hover:bg-[#FBECEF] hover:text-[#694B3C] data-[active=true]:bg-[#F8C8D8] data-[active=true]:text-[#694B3C]"
+                      className={`
+                        h-11 rounded-full px-4 text-brown
+                        transition-colors duration-200
+                      ${
+                      isActive
+                        ? "bg-soft-pink hover:bg-soft-pink hover:text-brown"
+                        : "hover:bg-soft-pink/50 hover:text-brown"
+                      }
+                        data-[active=true]:bg-soft-pink
+                      data-[active=true]:text-brown
+                      `}
                     >
                       <Icon />
 
                       <span>{item.title}</span>
 
                       {item.badge && (
-                        <Badge className="ml-auto bg-[#F2CEDA] text-[#694B3C]">
+                        <Badge className="ml-auto bg-soft-pink text-brown">
                           {item.badge}
                         </Badge>
                       )}
